@@ -1,0 +1,5 @@
+# ai.quye.com
+User-agent: *
+Allow: /
+
+Sitemap: https://ai.quye.com/sitemap.xml

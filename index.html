@@ -1,27 +1,463 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pages 测试页 - skywalk163</title>
-  <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-           display: flex; align-items: center; justify-content: center;
-           min-height: 100vh; margin: 0; background: #0d1117; color: #e6edf3; }
-    .box { text-align: center; padding: 2rem 3rem; border: 1px solid #30363d;
-           border-radius: 12px; background: #161b22; }
-    h1 { color: #3fb950; margin: 0 0 .5rem; }
-    p { margin: .4rem 0; color: #8b949e; }
-    .ok { color: #3fb950; font-weight: bold; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai.quye.com — 让一个人成为超级个体</title>
+<meta name="description" content="把 Agent 从「会聊天」变成「能干活的团队」：光明中文编程语言、lightharness 可改的智能体框架、lightmem 共享记忆、hive 多机任务总线、hiveteam 公开看板。一个人、三台机器，跑出一条可验收的工程流水线。全部开源，不用注册。">
+<link rel="canonical" href="https://ai.quye.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ai.quye.com">
+<meta property="og:title" content="ai.quye.com — 一人公司的 AI 工程底座">
+<meta property="og:description" content="一个人的判断 + 一队可验收的 Agent + 一份不会随人离开的记忆。全部开源。">
+<meta property="og:url" content="https://ai.quye.com/">
+<meta name="theme-color" content="#12161a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=d015bb20">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ai.quye.com",
+  "url": "https://ai.quye.com/",
+  "description": "一人公司的 AI 工程底座：多机 Agent 协同、中文智能体框架、中文编程语言。",
+  "publisher": { "@type": "Organization", "name": "济宁市极快软件科技有限公司" }
+}
+</script>
 </head>
 <body>
-  <div class="box">
-    <h1>&#10004; GitHub Pages 部署成功</h1>
-    <p class="ok">如果你看到本页（且没有被跳转），说明站点已恢复正常。</p>
-    <p>仓库：skywalk163.github.io</p>
-    <p>部署时间：测试用 index.html</p>
-    <p>—— 这是你自己的干净内容，不含任何跳转脚本 ——</p>
+<a class="skip" href="#main">跳到正文</a>
+
+<!-- 片段:头-ai -->
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#12161a"/><path d="M22 46V22h13a9 9 0 0 1 0 18h-6" fill="none" stroke="#f7f5f0" stroke-width="4.5" stroke-linecap="square"/><circle cx="42" cy="44" r="3.6" fill="#c2402a"/></svg>
+      ai.quye <span class="brand-sub">AGENT FOUNDATION</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="#problem">问题</a>
+      <a href="#capability">能力</a>
+      <a href="#scenario">场景</a>
+<a href="#start">入场</a>
+      <a href="#limit">边界</a>
+      <a href="https://quye.com/super.html">超级个体 <span aria-hidden="true">↗</span></a>
+      <a href="https://quye.com/">quye.com <span aria-hidden="true">↗</span></a>
+    </nav>
   </div>
+</header>
+<!-- /片段:头-ai -->
+
+<main id="main">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+<p class="eyebrow">超级个体 · Agent Engineering</p>
+        <h1 class="display">让一个人，<br>也能是<em>一个团队</em>。</h1>
+        <p class="lead">把 Agent 从「会聊天」变成「能干活的团队」。五个开源组件分别负责表达、执行、记忆、调度和见证：会写、会做、记得住、能并行、可被核对。你不需要雇运维团队，也不需要买 SaaS。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#start">怎么开始 <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="https://github.com/skywalk163/hive" rel="noopener">看源码 <span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-note">不用注册 · 不用付费 · 没有后台账号 · 本页 ≈ 44 KB（gzip 后 ≈ 14 KB）</p>
+      </div>
+
+      <figure class="diagram">
+        <svg viewBox="0 0 380 372" role="img" aria-labelledby="stack-t">
+          <title id="stack-t">五层结构：表达层光明、执行层 lightharness、记忆层 lightmem、调度层 hive、沉淀层 Git 仓库</title>
+          <g font-family="ui-monospace, Menlo, Consolas, monospace">
+            <rect x="12" y="8" width="356" height="52" fill="#fff" stroke="#c4bdac"/>
+            <text x="26" y="28" font-size="9" fill="#a8331f">01 表达</text>
+            <text x="76" y="28" font-size="11.5" fill="#12161a" font-weight="600">光明 light</text>
+            <text x="26" y="46" font-size="9.5" fill="#5f656c">中文语法 · 分层文体 · 可编译成原生程序</text>
+
+            <path d="M190 60 L190 72" stroke="#c4bdac" stroke-width="1.2"/><path d="M190 72 l-3 -6 h6 z" fill="#c4bdac"/>
+
+            <rect x="12" y="78" width="356" height="52" fill="#fff" stroke="#c4bdac"/>
+            <text x="26" y="98" font-size="9" fill="#a8331f">02 执行</text>
+            <text x="76" y="98" font-size="11.5" fill="#12161a" font-weight="600">lightharness</text>
+            <text x="26" y="116" font-size="9.5" fill="#5f656c">流式对话 · 工具调用 · 插件热加载</text>
+
+            <path d="M190 130 L190 142" stroke="#c2402a" stroke-width="1.4"/><path d="M190 142 l-3 -6 h6 z" fill="#c2402a"/>
+
+            <rect x="12" y="148" width="356" height="52" fill="#12161a"/>
+            <text x="26" y="168" font-size="9" fill="#e07a5f">03 记忆</text>
+            <text x="76" y="168" font-size="11.5" fill="#f7f5f0" font-weight="600">lightmem 光明记忆</text>
+            <text x="26" y="186" font-size="9.5" fill="#9aa0a6">四层温度 · 多信号检索 · 跨 Agent 共享</text>
+
+            <path d="M190 200 L190 212" stroke="#c4bdac" stroke-width="1.2"/><path d="M190 212 l-3 -6 h6 z" fill="#c4bdac"/>
+
+            <rect x="12" y="218" width="356" height="52" fill="#fff" stroke="#c4bdac"/>
+            <text x="26" y="238" font-size="9" fill="#a8331f">04 调度</text>
+            <text x="76" y="238" font-size="11.5" fill="#12161a" font-weight="600">hive 蜂巢</text>
+            <text x="26" y="256" font-size="9.5" fill="#5f656c">任务卡 · 原子领取 · 租约回收 · 多机并行</text>
+
+            <path d="M190 270 L190 282" stroke="#c4bdac" stroke-width="1.2"/><path d="M190 282 l-3 -6 h6 z" fill="#c4bdac"/>
+
+            <rect x="12" y="288" width="356" height="52" fill="#fff" stroke="#c4bdac"/>
+            <text x="26" y="308" font-size="9" fill="#a8331f">05 沉淀</text>
+            <text x="76" y="308" font-size="11.5" fill="#12161a" font-weight="600">Git 仓库</text>
+            <text x="26" y="326" font-size="9.5" fill="#5f656c">代码 · 任务 · 结果 · 全部可审计</text>
+
+            <text x="12" y="364" font-size="8.5" fill="#5f656c">一个人负责判断，其余交给流水线</text>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap facts-grid">
+      <div class="fact"><span class="fact-num">04</span><span class="fact-label">开源组件（表达 · 执行 · 记忆 · 调度）</span></div>
+      <div class="fact"><span class="fact-num">0 元</span><span class="fact-label">起步成本（全开源）</span></div>
+      <div class="fact"><span class="fact-num">3 台</span><span class="fact-label">闲置机器即可组集群</span></div>
+      <div class="fact"><span class="fact-num">1 人</span><span class="fact-label">可维护的复杂度上限</span></div>
+    </div>
+  </div>
+
+  <section id="problem">
+    <div class="wrap two-col">
+      <div>
+        <span class="idx">01 / 问题</span>
+        <h2 style="font-size:clamp(22px,2.9vw,32px);letter-spacing:-.02em;margin-bottom:16px">一个人被拆成六个人用</h2>
+        <p style="color:var(--ink-2);font-size:15.5px;max-width:32em">一人公司最常见的死法不是没想法。是开发、运营、客服、财务、内容、项目管理全压在一个人身上，每一件都只能做到六十分。</p>
+        <p style="color:var(--ink-2);font-size:15.5px;max-width:32em;margin-top:14px">用聊天工具解决不了这个问题：对话结束，工作还在原地。你得到的是建议，不是交付物。</p>
+        <blockquote class="pull" style="margin-top:28px">
+          模型不缺聪明。缺的是有人把任务接过去，做完，并且留下证据。
+          <cite>—— 这是工程问题，不是提示词问题</cite>
+        </blockquote>
+      </div>
+      <div class="stack">
+        <div class="stack-item">
+          <span class="n">×</span>
+          <div><h3>对话式 AI 的终点是「一段文本」</h3><p>它帮你想，不替你做完。复制粘贴的那一步，仍然是你。</p></div>
+        </div>
+        <div class="stack-item">
+          <span class="n">×</span>
+          <div><h3>多开几个窗口，不等于并行</h3><p>三个 Agent 改同一份代码，最后合并靠人肉比对。并发需要隔离和锁。</p></div>
+        </div>
+        <div class="stack-item">
+          <span class="n">×</span>
+          <div><h3>没有记录，就没有复盘</h3><p>聊天记录一滚，谁做了什么、失败在哪，全部消失。</p></div>
+        </div>
+        <div class="stack-item">
+          <span class="n">×</span>
+          <div><h3>SaaS 的账单按人头算</h3><p>一人公司付得起一个人的钱，付不起一支团队的订阅费。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt" id="capability">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="idx">02 / 能力</span>
+          <h2>我们卖的不是仓库，是四种能力</h2>
+        </div>
+        <p class="sec-desc">项目只是实现方式。你真正得到的是四件事：经验留得住、任务交得出去、执行改得动、结果查得到。</p>
+      </div>
+
+      <div class="cards two-up">
+        <article class="card">
+          <div class="card-top"><span class="card-name">lightmem</span><span class="tag tag-live">v2.4.1</span></div>
+          <h3>让它记住你的业务，而不是每次重新认识你</h3>
+          <p>一个常驻的记忆服务，所有 AI 通过 MCP 连到同一个它。客户背景、历史决策、业务规则沉淀一次持续复用；四层温度让该忘的按时忘，让该记的一直在。</p>
+          <a class="card-link" href="https://quye.com/projects/lightmem.html">记忆层怎么工作 <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+<div class="card-top"><span class="card-name">hive</span><span class="tag tag-live">v0.16.11</span></div>
+          <h3>把活分出去，且不会打起来</h3>
+          <p>任务写成卡片放进 Git 仓库，多台机器上的 Agent 自己来领。领取靠 push 的原子性，一个任务只会被领走一次；机器挂了，租约到期自动重派。12 月起还多一道闸门：卡面没登记的路径，提交会被直接拒绝。</p>
+          <a class="card-link" href="https://quye.com/projects/hive.html">工作机制 <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="card-name">hiveteam</span><span class="tag tag-live">看板已上线</span></div>
+          <h3>让客户看见活是怎么干的</h3>
+          <p>hive 管卡片调度，Buzz 频道留签名证据，公开看板把「谁领了哪张卡、走到哪一步、交付了什么」实时摆出来。不用注册就能看，也不用相信我们的截图。</p>
+          <a class="card-link" href="https://quye.com/projects/hiveteam.html">看这个台面 <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="card-name">lightharness</span><span class="tag tag-live">v0.7.0-rc1</span></div>
+          <h3>执行逻辑读得懂，也改得动</h3>
+          <p>Agent 的工具定义、循环终止、提示拼装都用中文写在文件里，已接 MCP、plan 模式与多提供商网关。行为不对时，你能顺着代码找到那一行，而不是在 issue 区等回复。</p>
+          <a class="card-link" href="https://quye.com/projects/lightharness.html">它长什么样 <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="card-name">light</span><span class="tag tag-live">v0.4.4</span></div>
+          <h3>让中文成为一等公民</h3>
+          <p>30 个永久冻结的核心字，向上叠出白话体、文言体、领域嵌入。写得像中文，编译出来是原生程序，还能直接引用 Python、C、Go 的库。</p>
+          <a class="card-link" href="https://quye.com/projects/light.html">语言档案 <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+      </div>
+
+      <p style="margin-top:26px;font-size:14px;color:var(--ink-3);max-width:52em">为什么不是「AI 工具导航站」：导航站拼收录量和流量，我们拼工程深度。一个链接不会替你干活，一条流水线会。</p>
+    </div>
+  </section>
+
+  <section id="scenario">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="idx">03 / 场景</span>
+          <h2>它一天里具体替你做什么</h2>
+        </div>
+        <p class="sec-desc">以下是设计场景，不是客户案例——我们还没有客户。但有一条真实的开发日志可以核对：十天、100 张任务卡、8 种 AI 客户端在同一队列上领活。<a href="https://quye.com/case.html">读实践案例 →</a></p>
+      </div>
+
+      <div class="stack">
+        <div class="stack-item">
+          <span class="n">S—01</span>
+          <div>
+            <h3>客户背景只交代一次</h3>
+            <p>做咨询、设计、代理这类服务型一人公司，最耗时的是重复解释客户。lightmem 记住每个客户的行业、历史方案、偏好与禁忌，换一个 AI 工具出方案时自动带入——不用第三次讲「这家不接受账期」。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">S—02</span>
+          <div>
+            <h3>隔两周回来，还接得上</h3>
+            <p>独立开发者最贵的是上下文重建：为什么当时选了这个方案、踩过哪个坑。把决策写进 L2 长期记忆，两周后开新会话，Agent 先 recall 再动手，你省掉半天回忆。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">S—03</span>
+          <div>
+            <h3>一个人 + 三台闲置机器，同时推进五条任务线</h3>
+            <p>笔记本写前端、旧台式跑测试、云主机做夜间批处理。每台机器领不同的卡，一台宕机不影响其余四条线；第二天早上看 <span class="code-inline">digest</span> 就知道哪张卡反复失败、慢在哪。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">S—04</span>
+          <div>
+            <h3>把反复发生的判断，做成一次搭建、长期复用的 Agent</h3>
+            <p>合同条款比对、发票信息核对、竞品页面巡检——这类「每天都要看一眼」的活，做成带工具的 Agent 之后，成本从按次付费变成一次搭建。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">S—05</span>
+          <div>
+            <h3>给客户交付一个「他能自己改」的 AI 助手</h3>
+            <p>源码交给客户，执行逻辑用中文写着，记忆存在客户自己的机器上。客户想加一个内部系统对接，自己就能加，不必等你排期——这既是交付优势，也是你不被锁死的理由。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">S—06</span>
+          <div>
+            <h3>夜间班次：Agent 干活，人早上验收</h3>
+            <p>把不需要即时判断的任务排到夜里，结果以结构化 JSON 落在仓库里。人只在合并前看一眼 diff 和验收结论——审阅比生产省时间，这是杠杆所在。</p>
+          </div>
+        </div>
+      </div>
+
+      <p style="margin-top:26px;font-size:14px;color:var(--ink-3);max-width:54em">按职业看具体的分工表：<a href="https://quye.com/solutions/live.html">一人直播</a> · <a href="https://quye.com/solutions/video.html">一人短视频</a> · <a href="https://quye.com/solutions/drama.html">一人短剧工作室</a> · <a href="https://quye.com/solutions/dev.html">一人软件开发</a>。每页都写了「我们不做的那几件事」，看清楚了再决定。</p>
+    </div>
+  </section>
+
+  <section class="section-alt" id="start">
+    <div class="wrap two-col">
+      <div class="prose">
+        <h2>三步，今晚就能跑起来</h2>
+        <p>顺序是刻意的：<strong>先装记忆，再让它干活，最后才改装大脑</strong>。因为记忆是唯一一个「装完立刻感觉到不同」的部件，而改执行层是工程决定，可以晚点做。</p>
+        <p style="font-size:14px"><a href="/start.html">但这三个可以单独装，不必成套</a>——上手页按「你现在最烦哪件事」分开写，每个都标了前置依赖、成功信号和装不上先查哪一条。</p>
+
+        <h3>① 先给所有 AI 装一个共同的记忆</h3>
+        <pre class="code">git clone https://github.com/skywalk163/lightmem.git
+<span class="c"># 国内慢就换镜像：https://gitcode.com/skywalk163/lightmem.git</span>
+cd lightmem
+sh integrations/quickstart/install.sh
+
+<span class="c"># REST  : http://127.0.0.1:7443</span>
+<span class="c"># MCP   : http://127.0.0.1:7444/mcp   ← 给 AI 接的是这个</span></pre>
+        <p style="margin-top:14px">脚本会编译、签发 8 份 token、起服务，并生成一份给 AI 看的接入说明。把生成的 <span class="code-inline">agent-prompt.md</span> 交给任意一个有文件权限的 AI，它自己去改配置。装完先冒烟：让它调一次 <span class="code-inline">lightmem_health</span>，看到 <span class="code-inline">{"status":"ok"}</span> 就成了。</p>
+
+        <h3>② 再让它干活：一张任务卡，派给一台机器</h3>
+        <pre class="code">git clone https://github.com/skywalk163/hive.git
+<span class="c"># 国内慢就换镜像：https://gitcode.com/skywalk163/hive.git</span>
+cd hive &amp;&amp; python3 hive.py --dir . init
+
+python3 hive.py --dir . task new --title <span class="s">"给首页加一个 404 页面"</span> \
+        --repo my-site --paths src/ --verify <span class="s">"npm run build"</span>
+python3 hive.py --dir . dispatch
+python3 hive.py --dir . work --agent my-laptop</pre>
+
+        <h3>③ 想换掉执行层，再装 lightharness</h3>
+        <pre class="code">git clone https://github.com/skywalk163/lightharness.git
+cd lightharness
+<span class="c"># 一键拉齐 light / lightplugin / lightharness 三仓（Windows 用 fetch-deps.ps1）</span>
+bash scripts/fetch-deps.sh
+cd lightharness-deps/lightharness
+python 运行.py examples/运行Web服务器.light
+<span class="c"># 浏览器里填 API Key，保存即热更新</span></pre>
+        <p style="margin-top:16px">它默认按兄弟目录查找光明编译器和插件生态；fetch-deps 脚本会把三个仓并排放好，手动摆放时也要保持同一父目录。</p>
+      </div>
+
+      <div>
+        <div class="note">
+          <h3>你还需要准备什么</h3>
+          <ul>
+            <li>Go 1.25+（lightmem 需要，仓库里纯标准库）。</li>
+            <li>Python 3.10+（hive 核心只用标准库）。</li>
+            <li>一个 Git 远程仓，能 push 就行。</li>
+            <li>模型：任何 OpenAI 兼容接口，或本地 Ollama。</li>
+            <li>真要长期存记忆时，再准备一个 PostgreSQL + pgvector。</li>
+          </ul>
+        </div>
+        <div class="note" style="margin-top:16px">
+          <h3>不需要什么</h3>
+          <ul>
+            <li>不需要 Kubernetes 或消息队列（hive 连数据库都不要）。</li>
+            <li>不需要 Docker：lightmem 默认档就是一个 SQLite 文件。</li>
+            <li>不需要公网 IP 或开放入站端口。</li>
+            <li>不需要把代码交给任何第三方平台。</li>
+          </ul>
+        </div>
+        <p style="margin-top:22px">
+          <a class="btn" href="https://github.com/skywalk163/lightmem" rel="noopener">从记忆开始 <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" style="margin-left:10px" href="https://gitcode.com/skywalk163/lightmem" rel="noopener">GitCode 镜像 <span class="arrow" aria-hidden="true">↗</span></a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="limit">
+    <div class="wrap two-col">
+      <div>
+        <span class="idx">04 / 边界</span>
+        <h2 style="font-size:clamp(22px,2.9vw,32px);letter-spacing:-.02em;margin-bottom:16px">它现在做不到什么</h2>
+        <p style="color:var(--ink-2);font-size:15.5px;max-width:32em">把这一节放在前面，是为了让你在花时间之前就知道风险。四个项目都在活跃迭代，接口会变。</p>
+        <p style="color:var(--ink-2);font-size:15.5px;max-width:32em;margin-top:14px">如果你需要的是开箱即用的成品 SaaS，或者要求 SLA 与值守，我们明确不适合。</p>
+      </div>
+      <div class="note">
+        <h3>诚实清单</h3>
+        <ul>
+          <li><strong>lightmem 的 solo 档只存标量，不存向量</strong>：SQLite 档是真持久化（落盘 <span class="code-inline">data/lims.sqlite</span>，重启仍在），但 sqlite-vec 未接入，语义召回要上 family 档（PostgreSQL + pgvector）。</li>
+          <li>lightmem 换发 token 必须重启服务，否则新 token 一直 401。</li>
+          <li>不做自动合并到主干。合并仍需人判断。</li>
+          <li>不做实时协同编辑。任务是批处理，不是结对编程。</li>
+          <li>不承诺单机极限并发。建议从 3–4 张卡并行开始。</li>
+          <li>lightharness 仍是 rc 版本：功能对标 70+ 张卡已完成，但生态接入与打磨还在继续。</li>
+          <li>光明的 LLVM 后端不支持依赖 Python 生态的项目。</li>
+          <li>没有在线 Demo，也不打算做——请在你自己的机器上跑。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="wrap">
+      <p class="eyebrow">One more thing</p>
+      <h2>下一个风口不是又一个 Agent，是让一个人能指挥一群 Agent 的那层东西。</h2>
+      <p>Agent 正在同质化，竞争重心从「会对话」转向「能持续跟进事务、调度工具、交付结果」。而一人公司的技术栈仍然稀缺——这正是我们在占的位置。</p>
+      <div class="hero-actions">
+        <a class="btn" href="mailto:hello@quye.com">聊聊你的场景 <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="https://quye.com/projects.html">看全部技术资产</a>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap wrap-narrow">
+      <span class="idx">常见问题</span>
+      <h2 style="font-size:clamp(20px,2.6vw,28px);margin-bottom:22px">几个会被反复问到的问题</h2>
+
+      <div class="stack">
+        <div class="stack-item">
+          <span class="n">Q1</span>
+          <div>
+            <h3>一定要三台机器吗？</h3>
+            <p>不用。一台机器也能跑，只是「并行」变成了「排队」。hive 的价值在于任务有记录、可回收、可复盘，这一点单机同样成立。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">Q2</span>
+          <div>
+            <h3>必须会写光明吗？</h3>
+            <p>用 hive 不需要。只有当你想要一个中文可读、可改的执行层时，才需要碰光明和 lightharness。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">Q3</span>
+          <div>
+            <h3>我的代码和数据会被上传吗？</h3>
+            <p>不会。所有东西都在你自己的 Git 仓库和机器上，模型请求直接发往你自己配置的 API 端点。我们没有后台，也没有账号体系。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">Q4</span>
+          <div>
+            <h3>这和 ChatGPT 自带的「记忆」有什么区别？</h3>
+            <p>三处不同：一是<strong>独立</strong>——它不在任何一家模型厂商手里，数据在你机器上，可导出可删除；二是<strong>共享</strong>——你常用的五个 AI 工具连的是同一个记忆，不是一个账号一份；三是<strong>可分层</strong>——你能指定什么进 L2 长期、什么只在 L0 待几分钟，也能按租户隔离。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">Q5</span>
+          <div>
+            <h3>记忆服务要不要 24 小时开着？</h3>
+            <p>要。它是常驻进程，你把 AI 关掉它也在。个人用就是一个本机服务，启动脚本可以用 rc.d / systemd 管起来，仓库里还带了看门狗脚本处理「进程在但后端连不上」的情况。</p>
+          </div>
+        </div>
+        <div class="stack-item">
+          <span class="n">Q6</span>
+          <div>
+            <h3>能用在团队里吗？</h3>
+            <p>能，但它是按「几台自己的机器」设计的，不是多租户平台。团队用建议先约定任务卡的粒度与验收标准，否则会退化成聊天。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 片段:脚-ai -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#f7f5f0"/><path d="M22 46V22h13a9 9 0 0 1 0 18h-6" fill="none" stroke="#12161a" stroke-width="4.5" stroke-linecap="square"/><circle cx="42" cy="44" r="3.6" fill="#c2402a"/></svg>
+          济宁市极快软件科技有限公司
+        </div>
+        <p class="foot-desc">ai.quye.com 是「超级个体」这套底座的产品入口。母公司站点：<a href="https://quye.com/">quye.com</a>。</p>
+      </div>
+      <div>
+        <h4>平台</h4>
+        <ul>
+          <li><a href="#problem">问题</a></li>
+          <li><a href="#capability">能力</a></li>
+          <li><a href="#scenario">场景</a></li>
+<li><a href="#start">入场</a></li>
+          <li><a href="https://quye.com/super.html" rel="noopener">超级个体 ↗</a></li>
+          <li><a href="https://quye.com/updates.html" rel="noopener">更新日志 ↗</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>代码</h4>
+        <ul>
+          <li><a href="https://github.com/skywalk163/hive" rel="noopener">hive</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/hive" rel="noopener">镜像</a></span></li>
+          <li><a href="https://github.com/skywalk163/lightharness" rel="noopener">lightharness</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/lightharness" rel="noopener">镜像</a></span></li>
+          <li><a href="https://github.com/skywalk163/lightmem" rel="noopener">lightmem</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/lightmem" rel="noopener">镜像</a></span></li>
+          <li><a href="https://github.com/skywalk163/light" rel="noopener">light</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/light" rel="noopener">镜像</a></span></li>
+          <li><a href="https://github.com/skywalk163/hiveteam" rel="noopener">hiveteam</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/hiveteam" rel="noopener">镜像</a></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year>2026</span> 济宁市极快软件科技有限公司</span>
+      <span>内容快照 2026-12-15 · 站点版本 0.1.0 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备15006540号</a></span>
+      <span class="beian-ga"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=37080202000658" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;color:#939393;"><img src="/ghs.png" alt="公安联网备案" width="14" height="14"/><span style="margin-left:5px;">鲁公网安备 37080202000658号</span></a></span>
+    </div>
+  </div>
+</footer>
+<!-- /片段:脚-ai -->
+
+<script src="/assets/site.js?v=58c27277" defer></script>
 </body>
 </html>
