@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://ai.quye.com/">
 <meta name="theme-color" content="#12161a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css?v=d015bb20">
+<link rel="stylesheet" href="/assets/site.css?v=ac522201">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,12 +56,12 @@
       <div>
 <p class="eyebrow">超级个体 · Agent Engineering</p>
         <h1 class="display">让一个人，<br>也能是<em>一个团队</em>。</h1>
-        <p class="lead">把 Agent 从「会聊天」变成「能干活的团队」。五个开源组件分别负责表达、执行、记忆、调度和见证：会写、会做、记得住、能并行、可被核对。你不需要雇运维团队，也不需要买 SaaS。</p>
+        <p class="lead">把 Agent 从「会聊天」变成「能干活的团队」。六个开源组件分别负责表达、执行、记忆、调度、见证和编排治理：会写、会做、记得住、能并行、可被核对、你不在时也能运转。你不需要雇运维团队，也不需要买 SaaS。</p>
         <div class="hero-actions">
           <a class="btn" href="#start">怎么开始 <span class="arrow" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="https://github.com/skywalk163/hive" rel="noopener">看源码 <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
-        <p class="hero-note">不用注册 · 不用付费 · 没有后台账号 · 本页 ≈ 44 KB（gzip 后 ≈ 14 KB）</p>
+        <p class="hero-note">不用注册 · 不用付费 · 没有后台账号 · 本页 ≈ 29 KB（gzip 后 ≈ 10 KB）</p>
       </div>
 
       <figure class="diagram">
@@ -110,7 +110,7 @@
 
   <div class="facts">
     <div class="wrap facts-grid">
-      <div class="fact"><span class="fact-num">04</span><span class="fact-label">开源组件（表达 · 执行 · 记忆 · 调度）</span></div>
+      <div class="fact"><span class="fact-num">06</span><span class="fact-label">开源组件（表达 · 执行 · 记忆 · 调度 · 见证 · 治理）</span></div>
       <div class="fact"><span class="fact-num">0 元</span><span class="fact-label">起步成本（全开源）</span></div>
       <div class="fact"><span class="fact-num">3 台</span><span class="fact-label">闲置机器即可组集群</span></div>
       <div class="fact"><span class="fact-num">1 人</span><span class="fact-label">可维护的复杂度上限</span></div>
@@ -157,7 +157,7 @@
           <span class="idx">02 / 能力</span>
           <h2>我们卖的不是仓库，是四种能力</h2>
         </div>
-        <p class="sec-desc">项目只是实现方式。你真正得到的是四件事：经验留得住、任务交得出去、执行改得动、结果查得到。</p>
+        <p class="sec-desc">项目只是实现方式。你真正得到的是四件事：经验留得住、任务交得出去、执行改得动、结果查得到；再加上灯台 beacon，把这条链路编排成你不在时也能运转的治理层。</p>
       </div>
 
       <div class="cards two-up">
@@ -180,6 +180,13 @@
           <h3>让客户看见活是怎么干的</h3>
           <p>hive 管卡片调度，Buzz 频道留签名证据，公开看板把「谁领了哪张卡、走到哪一步、交付了什么」实时摆出来。不用注册就能看，也不用相信我们的截图。</p>
           <a class="card-link" href="https://quye.com/projects/hiveteam.html">看这个台面 <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="card-name">beacon</span><span class="tag tag-live">控制台已落地</span></div>
+          <h3>你不在的时候，公司还在运转</h3>
+          <p>灯台是 OPC 底座的编排层与治理层：收目标、拆任务、派卡片、看进度、收结果。2026-12-18 Windows 值守机定时器真触发：领 5 卡、完 5 张、失败 0、零人工；V11~V14 补齐组织权限、共脑知识库、预设计契约与合规层。</p>
+          <a class="card-link" href="https://quye.com/projects/beacon.html">认识灯台 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
@@ -331,7 +338,7 @@ python 运行.py examples/运行Web服务器.light
       <div>
         <span class="idx">04 / 边界</span>
         <h2 style="font-size:clamp(22px,2.9vw,32px);letter-spacing:-.02em;margin-bottom:16px">它现在做不到什么</h2>
-        <p style="color:var(--ink-2);font-size:15.5px;max-width:32em">把这一节放在前面，是为了让你在花时间之前就知道风险。四个项目都在活跃迭代，接口会变。</p>
+        <p style="color:var(--ink-2);font-size:15.5px;max-width:32em">把这一节放在前面，是为了让你在花时间之前就知道风险。六个项目都在活跃迭代，接口会变。</p>
         <p style="color:var(--ink-2);font-size:15.5px;max-width:32em;margin-top:14px">如果你需要的是开箱即用的成品 SaaS，或者要求 SLA 与值守，我们明确不适合。</p>
       </div>
       <div class="note">
@@ -446,18 +453,19 @@ python 运行.py examples/运行Web服务器.light
           <li><a href="https://github.com/skywalk163/lightmem" rel="noopener">lightmem</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/lightmem" rel="noopener">镜像</a></span></li>
           <li><a href="https://github.com/skywalk163/light" rel="noopener">light</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/light" rel="noopener">镜像</a></span></li>
           <li><a href="https://github.com/skywalk163/hiveteam" rel="noopener">hiveteam</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/hiveteam" rel="noopener">镜像</a></span></li>
+          <li><a href="https://github.com/skywalk163/beacon" rel="noopener">灯台 beacon</a> <span class="mir">· <a href="https://gitcode.com/skywalk163/beacon" rel="noopener">镜像</a></span></li>
         </ul>
       </div>
     </div>
     <div class="foot-bottom">
       <span>© <span data-year>2026</span> 济宁市极快软件科技有限公司</span>
-      <span>内容快照 2026-12-15 · 站点版本 0.1.0 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备15006540号</a></span>
+      <span>内容快照 2026-12-21 · 站点版本 0.2.0 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备15006540号</a></span>
       <span class="beian-ga"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=37080202000658" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;color:#939393;"><img src="/ghs.png" alt="公安联网备案" width="14" height="14"/><span style="margin-left:5px;">鲁公网安备 37080202000658号</span></a></span>
     </div>
   </div>
 </footer>
 <!-- /片段:脚-ai -->
 
-<script src="/assets/site.js?v=58c27277" defer></script>
+<script src="/assets/site.js?v=ffa4f4a6" defer></script>
 </body>
 </html>
