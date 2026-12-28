@@ -164,42 +164,42 @@
         <article class="card">
           <div class="card-top"><span class="card-name">lightmem</span><span class="tag tag-live">v2.4.1</span></div>
           <h3>让它记住你的业务，而不是每次重新认识你</h3>
-          <p>一个常驻的记忆服务，所有 AI 通过 MCP 连到同一个它。客户背景、历史决策、业务规则沉淀一次持续复用；四层温度让该忘的按时忘，让该记的一直在。12 月轻量升级合入，安全升级 0.88 有条件 GO、蓝绿热替换隔离真机 GO（生产未启用）。</p>
+          <p>一个常驻的记忆服务，所有 AI 通过 MCP 连到同一个它。客户背景、历史决策、业务规则沉淀一次持续复用；四层温度让该忘的按时忘，让该记的一直在。12 月轻量升级合入，安全升级 0.88 有条件 GO、蓝绿 60 分钟 soak 复验 GO（31658 请求 / 120-120 切换，生产未启用）。</p>
           <a class="card-link" href="https://quye.com/projects/lightmem.html">记忆层怎么工作 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
 <div class="card-top"><span class="card-name">hive</span><span class="tag tag-live">v0.17.00</span></div>
           <h3>把活分出去，且不会打起来</h3>
-          <p>任务写成卡片放进 Git 仓库，多台机器上的 Agent 自己来领。领取靠 push 的原子性，一个任务只会被领走一次；机器挂了，租约到期自动重派。12-22 发布 v0.17.00：派生行缓存、store 批量读、增量刷新、dashboard 快照直读 store。</p>
+          <p>任务写成卡片放进 Git 仓库，多台机器上的 Agent 自己来领。领取靠 push 的原子性，一个任务只会被领走一次；机器挂了，租约到期自动重派。12-22 发布 v0.17.00：派生行缓存、store 批量读、增量刷新、dashboard 快照直读 store；T-1337 四板周报统计与归档收口。</p>
           <a class="card-link" href="https://quye.com/projects/hive.html">工作机制 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="card-top"><span class="card-name">hiveteam</span><span class="tag tag-live">看板已上线</span></div>
           <h3>让客户看见活是怎么干的</h3>
-          <p>hive 管卡片调度，Buzz 频道留签名证据，公开看板把「谁领了哪张卡、走到哪一步、交付了什么」实时摆出来。不用注册就能看，也不用相信我们的截图。Demo Agent 已零配置开箱即用并上线 <span class="code-inline">/agents.html</span>，真实外部 agent 试用反馈待补。</p>
+          <p>hive 管卡片调度，Buzz 频道留签名证据，公开看板把「谁领了哪张卡、走到哪一步、交付了什么」实时摆出来。不用注册就能看，也不用相信我们的截图。Demo Agent 已零配置开箱即用并上线 <span class="code-inline">/agents.html</span>，试用记录 / 漏斗工具已交付，真实外部 agent 试用待执行。</p>
           <a class="card-link" href="https://quye.com/projects/hiveteam.html">看这个台面 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="card-top"><span class="card-name">beacon</span><span class="tag tag-live">控制台已落地</span></div>
           <h3>你不在的时候，公司还在运转</h3>
-          <p>灯台是 OPC 底座的编排层与治理层：收目标、拆任务、派卡片、看进度、收结果。V11~V14 四能力 43 卡收口，全量基线 1255 passed，Web 控制台八视图落地；预算与知识注入影子期未到期，真人外部试测待补。</p>
+          <p>灯台是 OPC 底座的编排层与治理层：收目标、拆任务、派卡片、看进度、收结果。V11~V14 四能力 43 卡收口，全量基线 1255 passed，Web 控制台八视图落地；知识注入影子期 85.09h/336h（4/14 夜）未到期，连续 6 夜真产物达标（12-22~12-27），真人外部试测待执行。</p>
           <a class="card-link" href="https://quye.com/projects/beacon.html">认识灯台 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="card-top"><span class="card-name">lightharness</span><span class="tag tag-live">v0.7.0-rc1</span></div>
           <h3>执行逻辑读得懂，也改得动</h3>
-          <p>Agent 的工具定义、循环终止、提示拼装都用中文写在文件里，已接 MCP、plan 模式与多提供商网关。12 月批 A 原生编译 30/30 通过，四平台独立产物 built（签名 / 公证 / 真实 LLM API 验收待办）。行为不对时，你能顺着代码找到那一行，而不是在 issue 区等回复。</p>
+          <p>Agent 的工具定义、循环终止、提示拼装都用中文写在文件里，已接 MCP、plan 模式与多提供商网关。12 月批 A 原生编译 30/30 通过，四平台独立产物 built（签名 / 公证 / 真实 LLM API 验收待办）；T-1320 原生产物走完整预设注册表 / 工具闭包（stub 跑通）、T-1322 HTTP 并发恢复、T-1340 / T-1342 / T-1346 修复已合入。行为不对时，你能顺着代码找到那一行，而不是在 issue 区等回复。</p>
           <a class="card-link" href="https://quye.com/projects/lightharness.html">它长什么样 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
           <div class="card-top"><span class="card-name">light</span><span class="tag tag-live">v0.4.6</span></div>
           <h3>让中文成为一等公民</h3>
-          <p>30 个永久冻结的核心字，向上叠出白话体、文言体、领域嵌入。写得像中文，编译出来是原生程序，还能直接引用 Python、C、Go 的库。v0.4.5 tag / wheel 就绪，v0.4.6 补齐 <span class="code-inline">python -m light</span> 模块入口（PyPI 上传待办）。</p>
+          <p>30 个永久冻结的核心字，向上叠出白话体、文言体、领域嵌入。写得像中文，编译出来是原生程序，还能直接引用 Python、C、Go 的库。v0.4.5 tag / wheel 就绪，v0.4.6 补齐 <span class="code-inline">python -m light</span> 模块入口（PyPI 上传待办）；原生腿回归集、内建清单门禁与四平台 CI 收口已落地。</p>
           <a class="card-link" href="https://quye.com/projects/light.html">语言档案 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
       </div>
@@ -459,7 +459,7 @@ python 运行.py examples/运行Web服务器.light
     </div>
     <div class="foot-bottom">
       <span>© <span data-year>2026</span> 济宁市极快软件科技有限公司</span>
-      <span>内容快照 2026-12-26 · 站点版本 0.3.0 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备15006540号</a></span>
+      <span>内容快照 2026-12-28 · 站点版本 0.3.0 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备15006540号</a></span>
       <span class="beian-ga"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=37080202000658" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;color:#939393;"><img src="/ghs.png" alt="公安联网备案" width="14" height="14"/><span style="margin-left:5px;">鲁公网安备 37080202000658号</span></a></span>
     </div>
   </div>
