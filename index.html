@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ai.quye.com — 让一个人成为超级个体</title>
-<meta name="description" content="把 Agent 从「会聊天」变成「能干活的团队」：光明中文编程语言、lightharness 可改的智能体框架、lightmem 共享记忆、hive 多机任务总线、hiveteam 公开看板。一个人、三台机器，跑出一条可验收的工程流水线。全部开源，不用注册。">
+<meta name="description" content="把 Agent 从「会聊天」变成「能干活的团队」：光明中文编程语言、lightharness 可改的智能体框架、lightmem 共享记忆、hive 多机任务总线、hiveteam 外网接入与公开看板。十轮 FDE 交付工程（250 张任务卡）把它们拼成一条可执行、有记忆、能协作、可验收、可治理、可外接的流水线。全部开源，不用注册。">
 <link rel="canonical" href="https://ai.quye.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ai.quye.com">
@@ -43,6 +43,7 @@
 <a href="#start">入场</a>
       <a href="#limit">边界</a>
       <a href="https://quye.com/super.html">超级个体 <span aria-hidden="true">↗</span></a>
+      <a href="https://quye.com/fde.html">FDE 交付工程 <span aria-hidden="true">↗</span></a>
       <a href="https://quye.com/">quye.com <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
@@ -56,12 +57,12 @@
       <div>
 <p class="eyebrow">超级个体 · Agent Engineering</p>
         <h1 class="display">让一个人，<br>也能是<em>一个团队</em>。</h1>
-        <p class="lead">把 Agent 从「会聊天」变成「能干活的团队」。六个开源组件分别负责表达、执行、记忆、调度、见证和编排治理：会写、会做、记得住、能并行、可被核对、你不在时也能运转。你不需要雇运维团队，也不需要买 SaaS。</p>
+        <p class="lead">把 Agent 从「会聊天」变成「能干活的团队」。六个开源组件分别负责表达、执行、记忆、调度、见证和编排治理：会写、会做、记得住、能并行、可被核对、你不在时也能运转。十轮 FDE 交付工程之后，它们进一步拼成一条<strong>可执行、有记忆、能协作、可验收、可治理、可外接</strong>的交付流水线。你不需要雇运维团队，也不需要买 SaaS。</p>
         <div class="hero-actions">
           <a class="btn" href="#start">怎么开始 <span class="arrow" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="https://github.com/skywalk163/hive" rel="noopener">看源码 <span class="arrow" aria-hidden="true">↗</span></a>
         </div>
-        <p class="hero-note">不用注册 · 不用付费 · 没有后台账号 · 本页 ≈ 29 KB（gzip 后 ≈ 10 KB）</p>
+        <p class="hero-note">不用注册 · 不用付费 · 没有后台账号 · 本页 ≈ 33 KB（gzip 后 ≈ 12 KB）</p>
       </div>
 
       <figure class="diagram">
@@ -157,28 +158,28 @@
           <span class="idx">02 / 能力</span>
           <h2>我们卖的不是仓库，是四种能力</h2>
         </div>
-        <p class="sec-desc">项目只是实现方式。你真正得到的是四件事：经验留得住、任务交得出去、执行改得动、结果查得到；再加上灯台 beacon，把这条链路编排成你不在时也能运转的治理层。</p>
+        <p class="sec-desc">项目只是实现方式。你真正得到的是四件事：经验留得住、任务交得出去、执行改得动、结果查得到；再加上灯台 beacon 与 FDE 十轮交付闭环，把这条链路编排成你不在时也能运转、且每一步都有证据可复核的交付流水线。</p>
       </div>
 
       <div class="cards two-up">
         <article class="card">
           <div class="card-top"><span class="card-name">lightmem</span><span class="tag tag-live">v2.4.1</span></div>
           <h3>让它记住你的业务，而不是每次重新认识你</h3>
-          <p>一个常驻的记忆服务，所有 AI 通过 MCP 连到同一个它。客户背景、历史决策、业务规则沉淀一次持续复用；四层温度让该忘的按时忘，让该记的一直在。12 月轻量升级合入，安全升级 0.88 有条件 GO、蓝绿 60 分钟 soak 复验 GO（31658 请求 / 120-120 切换，生产未启用）。</p>
+          <p>一个常驻的记忆服务，所有 AI 通过 MCP 连到同一个它。客户背景、历史决策、业务规则沉淀一次持续复用；四层温度让该忘的按时忘，让该记的一直在。12 月轻量升级合入，安全升级 0.88 有条件 GO、蓝绿 60 分钟 soak 复验 GO（31658 请求 / 120-120 切换，生产未启用）。v2.4.1 另带 FDE 记忆工具 / SDK / OpenAPI 0.2.1：业务记忆十轮闭环（历史 / 发布 / 合并 / 规则库 / diff / 签名验证 / 离线包 / scan）。</p>
           <a class="card-link" href="https://quye.com/projects/lightmem.html">记忆层怎么工作 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
-<div class="card-top"><span class="card-name">hive</span><span class="tag tag-live">v0.17.00</span></div>
+<div class="card-top"><span class="card-name">hive</span><span class="tag tag-live">v0.17.01</span></div>
           <h3>把活分出去，且不会打起来</h3>
-          <p>任务写成卡片放进 Git 仓库，多台机器上的 Agent 自己来领。领取靠 push 的原子性，一个任务只会被领走一次；机器挂了，租约到期自动重派。12-22 发布 v0.17.00：派生行缓存、store 批量读、增量刷新、dashboard 快照直读 store；T-1337 四板周报统计与归档收口。</p>
+          <p>任务写成卡片放进 Git 仓库，多台机器上的 Agent 自己来领。领取靠 push 的原子性，一个任务只会被领走一次；机器挂了，租约到期自动重派。v0.17.01 完成 FDE 十轮治理闭环：干净分发（<span class="code-inline">init --fresh</span> / seed 审计 / clone-fresh）、外网接入的 hive 侧（external pull/import/trial）、大文件 / OpenI 中转（大文件不进 git）、remotes status/sync 与 release_check / release_pack。</p>
           <a class="card-link" href="https://quye.com/projects/hive.html">工作机制 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
         <article class="card">
-          <div class="card-top"><span class="card-name">hiveteam</span><span class="tag tag-live">看板已上线</span></div>
+          <div class="card-top"><span class="card-name">hiveteam</span><span class="tag tag-live">0.8.1 · 看板已上线</span></div>
           <h3>让客户看见活是怎么干的</h3>
-          <p>hive 管卡片调度，Buzz 频道留签名证据，公开看板把「谁领了哪张卡、走到哪一步、交付了什么」实时摆出来。不用注册就能看，也不用相信我们的截图。Demo Agent 已零配置开箱即用并上线 <span class="code-inline">/agents.html</span>，试用记录 / 漏斗工具已交付，真实外部 agent 试用待执行。</p>
+          <p>hive 管卡片调度，Buzz 频道留签名证据，公开看板把「谁领了哪张卡、走到哪一步、交付了什么」实时摆出来。不用注册就能看，也不用相信我们的截图。Demo Agent 已零配置开箱即用并上线 <span class="code-inline">/agents.html</span>；0.8.1 交付外网 Agent 网关（token 哈希鉴权 / 限流、任务 feed、TTL 预约、zip / git bundle 提交、admin 审核、artifact 指针），真实外部 agent 联调/试用待执行。</p>
           <a class="card-link" href="https://quye.com/projects/hiveteam.html">看这个台面 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
@@ -190,9 +191,9 @@
         </article>
 
         <article class="card">
-          <div class="card-top"><span class="card-name">lightharness</span><span class="tag tag-live">v0.7.0-rc1</span></div>
+          <div class="card-top"><span class="card-name">lightharness</span><span class="tag tag-live">v0.7.1-rc1</span></div>
           <h3>执行逻辑读得懂，也改得动</h3>
-          <p>Agent 的工具定义、循环终止、提示拼装都用中文写在文件里，已接 MCP、plan 模式与多提供商网关。12 月批 A 原生编译 30/30 通过，四平台独立产物 built（签名 / 公证 / 真实 LLM API 验收待办）；T-1320 原生产物走完整预设注册表 / 工具闭包（stub 跑通）、T-1322 HTTP 并发恢复、T-1340 / T-1342 / T-1346 修复已合入。行为不对时，你能顺着代码找到那一行，而不是在 issue 区等回复。</p>
+          <p>Agent 的工具定义、循环终止、提示拼装都用中文写在文件里，已接 MCP、plan 模式与多提供商网关。12 月批 A 原生编译 30/30 通过，四平台独立产物 built（签名 / 公证 / 真实 LLM API 验收待办）；v0.7.1-rc1 补 Demo 工具链 v0.6（manifest v2 / lint / smoke / retry / shard / fail-fast / report compare）；T-1320 原生产物走完整预设注册表 / 工具闭包（stub 跑通）、T-1322 HTTP 并发恢复、T-1340 / T-1342 / T-1346 修复已合入。行为不对时，你能顺着代码找到那一行，而不是在 issue 区等回复。</p>
           <a class="card-link" href="https://quye.com/projects/lightharness.html">它长什么样 <span class="arrow" aria-hidden="true">→</span></a>
         </article>
 
@@ -205,6 +206,31 @@
       </div>
 
       <p style="margin-top:26px;font-size:14px;color:var(--ink-3);max-width:52em">为什么不是「AI 工具导航站」：导航站拼收录量和流量，我们拼工程深度。一个链接不会替你干活，一条流水线会。</p>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <div class="wrap two-col">
+      <div class="prose">
+        <span class="idx">02.5 / 交付流水线</span>
+        <h2>从「能用」到「可验收」：十轮交付闭环</h2>
+        <p>工具能调用，不等于活能交出去。2026-12-31 收官的是 FDE 十轮闭环（v0.2~v0.8，合计 250 张任务卡）：Discovery 签字哈希链 → 计划 → 任务卡 / 原子领取 / worktree 隔离 → verify → 验收文档 → 发布体检与发布包。每一步都留下可复核的证据。</p>
+        <ul>
+          <li><strong>业务视图与审计证据</strong>：只读看板、OpenAPI、审计哈希链、分享令牌与订阅筛选，过程摆上台面。</li>
+          <li><strong>干净分发</strong>：<span class="code-inline">init --fresh</span> 与 seed 审计，clone 下来不带别人的 live 任务卡与结果。</li>
+          <li><strong>外网 Agent 网关</strong>：外网推理环境经 hiveteam 网关接任务（无 main push 权、需审核）；真实外部 agent 联调/试用待执行。</li>
+          <li><strong>大文件中转</strong>：数据集 / 模型走 OpenI 指针与分片续传，大文件不进 git。</li>
+        </ul>
+        <p><a href="https://quye.com/fde.html">读 FDE 交付工程页：十轮闭环、四层能力、版本矩阵与边界 <span aria-hidden="true">→</span></a></p>
+      </div>
+      <div>
+        <dl class="spec">
+          <div><dt>十轮</dt><dd>FDE v0.2 ~ v0.8</dd></div>
+          <div><dt>任务卡</dt><dd>250 张（29/35/34/40/46/51/15）</dd></div>
+          <div><dt>版本口径</dt><dd>hive 0.17.01 · hiveteam 0.8.1 · lightharness 0.7.1-rc1 · lightmem v2.4.1（工具 0.2.1）</dd></div>
+          <div><dt>快照</dt><dd>2026-12-31 · 站点 0.4.0</dd></div>
+        </dl>
+      </div>
     </div>
   </section>
 
@@ -442,6 +468,7 @@ python 运行.py examples/运行Web服务器.light
           <li><a href="#scenario">场景</a></li>
 <li><a href="#start">入场</a></li>
           <li><a href="https://quye.com/super.html" rel="noopener">超级个体 ↗</a></li>
+          <li><a href="https://quye.com/fde.html" rel="noopener">FDE 交付工程 ↗</a></li>
           <li><a href="https://quye.com/updates.html" rel="noopener">更新日志 ↗</a></li>
         </ul>
       </div>
@@ -459,7 +486,7 @@ python 运行.py examples/运行Web服务器.light
     </div>
     <div class="foot-bottom">
       <span>© <span data-year>2026</span> 济宁市极快软件科技有限公司</span>
-      <span>内容快照 2026-12-28 · 站点版本 0.3.0 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备15006540号</a></span>
+      <span>内容快照 2026-12-31 · 站点版本 0.4.0 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">鲁ICP备15006540号</a></span>
       <span class="beian-ga"><a href="https://beian.mps.gov.cn/#/query/webSearch?code=37080202000658" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;color:#939393;"><img src="/ghs.png" alt="公安联网备案" width="14" height="14"/><span style="margin-left:5px;">鲁公网安备 37080202000658号</span></a></span>
     </div>
   </div>
